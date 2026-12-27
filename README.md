@@ -9,7 +9,7 @@ Change `YOUR-NAME` to your own address everywhere, for example `netbird.yourdoma
 ## What you need
 
 - A Linux server with one CPU and 2 GB of memory. I recommend a VPS, because your devices have to reach it from anywhere.
-- A name that points to it. Add an A record at your domain provider with the server's public IP address. If you don't have a domain, DuckDNS gives you a name for free.
+- A name that points to it. Add an A record at your domain provider with the server's public IP address. If you don't have a domain, [DuckDNS](https://www.duckdns.org) gives you a name for free.
 
 You can also host it at home. Then forward TCP 443 and UDP 3478 on your router to the server. This doesn't work if your provider shares one public address between customers (CGNAT), so use a VPS in that case.
 
@@ -70,7 +70,7 @@ If you leave out `--management-url`, it connects to NetBird's cloud instead of y
 
 ## 4. Connect your laptop
 
-Install the NetBird app. In its settings, change Management Server from Cloud to Self-hosted, put in `https://YOUR-NAME` and save. Then turn on the switch and sign in.
+Install the [NetBird app](https://docs.netbird.io/get-started/install). In its settings, change Management Server from Cloud to Self-hosted, put in `https://YOUR-NAME` and save. Then turn on the switch and sign in.
 
 To see if two devices talk directly to each other (P2P) or through your server (Relayed):
 
